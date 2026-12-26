@@ -1,0 +1,30 @@
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Large datasets & model weights (keep out of Git)
+*.pt
+*.pth
+*.onnx
+*.weights
+*.h5
+*.tflite
+data/raw/
+data/processed/
+runs/
